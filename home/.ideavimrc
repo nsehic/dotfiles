@@ -5,6 +5,7 @@
 
 set relativenumber
 set number
+set VimEverywhere
 
 " Source your .vimrc
 source ~/.vimrc
@@ -42,6 +43,7 @@ map <leader>r <Action>(Run)
 map <leader>R <Action>(RunAnything)
 map <leader>q <Action>(Stop)
 map grn <Action>(RenameElement)
+map gu <Action>(FindUsages)
 map <leader>tr <Action>(NextTab)
 map <leader>tl <Action>(PreviousTab)
 map <leader>cm <Action>(ExtractMethod)
@@ -62,6 +64,7 @@ nmap <leader>bp <Action>(GotoPreviousBookmark)
 nmap <leader>bn <Action>(GotoNextBookmark)
 nmap <leader>bl <Action>(ShowBookmarks)
 
+
 nmap <leader>b0 <Action>(GotoBookmark0)
 nmap <leader>b1 <Action>(GotoBookmark1)
 nmap <leader>b2 <Action>(GotoBookmark2)
@@ -79,6 +82,8 @@ vmap <leader>bm <Action>(ToggleBookmarkWithMnemonic)
 xmap <leader>bm <Action>(ToggleBookmarkWithMnemonic)
 
 vmap <leader>ai <Action>(AIAssistant.Editor.AskAiAssistantInEditor)
+map <C-t> <Action>(ActivateTerminalToolWindow)
+map <leader>t <Action>(Terminal.OpenInReworkedTerminal)
 
 nmap s <Action>(flash.search)
 xmap s <Action>(flash.search)
