@@ -99,6 +99,10 @@ function up
   gcloud components update
 end
 
+function lastcommit
+  git log --oneline | head -n 1
+end
+
 function clean-git-branches
   # Automatically detect the default remote branch (e.g., refs/remotes/origin/HEAD -> main)
   set -l default_branch (git remote show origin | string match -r 'HEAD branch: (.*)' | string replace -r 'HEAD branch: ' '')
