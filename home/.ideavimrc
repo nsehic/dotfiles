@@ -5,7 +5,7 @@
 
 set relativenumber
 set number
-set VimEverywhere
+" set VimEverywhere
 
 " Source your .vimrc
 source ~/.vimrc
